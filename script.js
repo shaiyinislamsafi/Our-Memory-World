@@ -3,10 +3,11 @@ console.log("Memory Website Loaded ❤️");
 // Photo Gallery
 
 const photos = [
-    "images/photo1.jpg",
-    "images/photo2.png",
-    "images/photo3.jpeg"
+    "photo1.jpg",
+    "photo2.png",
+    "photo3.jpeg"
 ];
+
 
 let currentPhoto = 0;
 const galleryImage = document.getElementById("galleryImage");
