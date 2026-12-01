@@ -1,5 +1,6 @@
 console.log("Memory Website Loaded ❤️");
 
+
 // Photo Gallery
 
 const photos = [
@@ -8,13 +9,31 @@ const photos = [
     "photo3.jpeg"
 ];
 
-
 let currentPhoto = 0;
+
 const galleryImage = document.getElementById("galleryImage");
 const photoCount = document.getElementById("photoCount");
+const galleryDots = document.getElementById("galleryDots");
 
 const nextButton = document.getElementById("nextButton");
 const prevButton = document.getElementById("prevButton");
+
+// Create Gallery Dots Once
+
+photos.forEach(function(photo, index) {
+    const dot = document.createElement("span");
+
+    dot.classList.add("gallery-dot");
+
+    dot.addEventListener("click", function() {
+        currentPhoto = index;
+        updateGallery();
+    });
+
+    galleryDots.appendChild(dot);
+});
+
+const dots = galleryDots.querySelectorAll(".gallery-dot");
 
 // Update Gallery
 
@@ -26,58 +45,29 @@ function updateGallery() {
         "Photo " + (currentPhoto + 1) +
         " of " + photos.length;
 
-    const galleryDots = document.getElementById("galleryDots");
-
-    galleryDots.innerHTML = "";
-
-    photos.forEach(function(photo, index) {
-
-        const dot = document.createElement("span");
-
-        dot.classList.add("gallery-dot");
-
-        if (index === currentPhoto) {
-            dot.classList.add("active");
-        }
-
-        dot.addEventListener("click", function() {
-            currentPhoto = index;
-            updateGallery();
-        });
-
-        galleryDots.appendChild(dot);
-
+    dots.forEach(function(dot, index) {
+        dot.classList.toggle("active", index === currentPhoto);
     });
-
 }
 
 // Next Button
 
 nextButton.addEventListener("click", function() {
-
-    currentPhoto++;
-
-    if (currentPhoto >= photos.length) {
-        currentPhoto = 0;
-    }
-
+    currentPhoto = (currentPhoto + 1) % photos.length;
     updateGallery();
-
 });
 
 // Previous Button
 
 prevButton.addEventListener("click", function() {
-
-    currentPhoto--;
-
-    if (currentPhoto < 0) {
-        currentPhoto = photos.length - 1;
-    }
-
+    currentPhoto = (currentPhoto - 1 + photos.length) % photos.length;
     updateGallery();
-
 });
+
+// Initial Gallery
+
+updateGallery();
+
 
 // Love Letter
 
