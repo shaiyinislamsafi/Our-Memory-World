@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Memory World ❤️</title>
+
+
+    <meta name="description" content="Welcome to Our Memory World. Every picture tells a beautiful story. ❤️">
+
+    <meta name="theme-color" content="#ff4d6d">
+
+    <meta property="og:title" content="Our Memory World ❤️">
+
+    <meta property="og:description" content="A beautiful little world full of memories.">
+
+    <meta property="og:type" content="website">
+
+
+
+
+    <link rel="stylesheet" href="style.css">
+
+
+
+
+
+</head>
+
+
+<body>
+
+
+
+
+<div id="scrollProgress"></div>    
+
+
+
+
+
+<nav class="navbar">
+
+    <button id="menuButton" class="menu-button">
+        ☰
+    </button>
+
+    <div id="navLinks" class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#countdown" class="nav-link">Countdown</a>
+        <a href="#calendar" class="nav-link">Calendar</a>
+        <a href="#letter" class="nav-link">Letter</a>
+        <a href="#qrcode" class="nav-link">QR Code</a>
+    </div>
+
+</nav>
+    <button id="themeButton">🌙 Dark Mode</button>
+
+
+    
+    <section id="home" class="card">
+        <h1 class="glow-text">
+         Our Little World ❤️
+        </h1>
+        <p>Every picture tells a story.</p>
+    </section>
+
+
+
+
+
+    <!-- Countdown Section -->
+
+
+    <section id="surprise">
+    <h2>A Special Surprise For You ❤️</h2>
+
+    <div class="gift-box" id="giftBox">
+        🎁
+    </div>
+
+
+    <p id="surpriseMessage">
+        You are very special to me! ❤️
+    </p>
+</section>
+
+
+
+
+<section id="countdown" class="card reveal">
+
+    <h2>Our Special Day ❤️</h2>
+
+    <p>Time left until our special day</p>
+
+    <div id="countdownTimer">
+        <h3 id="timeLeft">Loading...</h3>
+    </div>
+
+</section>
+
+
+
+
+
+
+    <!-- Special Calendar -->
+     
+
+<section id="calendar" class="card reveal"  >
+
+    <h2>Choose a Special Date 📅</h2>
+
+    <input type="date" id="specialDatePicker">
+
+    <p id="selectedDate">
+        Select a date to see it here.
+    </p>
+
+</section>
+
+
+
+
+
+
+
+
+<!-- Photo Gallery -->
+
+<div id="lightbox">
+    <span id="closeLightbox">&times;</span>
+    <img id="lightboxImage" src="" alt="Large photo">
+</div>
+
+<section id="gallery" class="card reveal">
+
+    <h2>Our Memories 📸</h2>
+
+    <img
+        id="galleryImage"
+        src="images/photo1.jpg"
+        alt="Memory Photo"
+    >
+
+    <div id="galleryDots"></div>
+
+    <p id="photoCount">Photo 1 of 3</p>
+
+    <button id="prevButton">Previous</button>
+    <button id="nextButton">Next</button>
+
+</section>
+
+
+
+
+
+
+
+
+    <!-- Love Letter -->
+
+
+
+     <section id="typingSection" class ="card reveal">
+    <h2>My Special Message ❤️</h2>
+
+    <h3 id="typingText"></h3>
+    </section>
+
+
+
+    <section id="letter" class="card">
+
+        <h2>A Special Letter 💌</h2>
+
+        <button id="letterButton">
+            Open Letter
+        </button>
+
+        <div id="letterContent">
+            <p>
+                Every moment becomes a beautiful memory.
+                Thank you for being part of this special story. ❤️
+            </p>
+        </div>
+
+    </section>
+
+
+
+
+
+
+    <!-- QR Code Section -->
+
+
+<section id="qrcode" class="card">
+
+    <h2>Visit Our Website 📱</h2>
+
+    <p>Enter your website link below.</p>
+
+    <input type="text" id="websiteURL" placeholder="Enter website URL">
+
+<button id="generateQR">Generate QR Code</button>
+
+<div id="qrResult"></div>
+</section>
+
+
+
+
+
+<section id="secretSection">
+    <h2>🔐 A Secret Message</h2>
+
+    <input
+        type="password"
+        id="secretPassword"
+        placeholder="Enter Password"
+    >
+
+    <button id="unlockButton">Unlock ❤️</button>
+
+    <p id="secretMessage" style="display: none;">
+    You make every moment special! ❤️
+    </p>
+
+    <p id="errorMessage"></p>
+</section>
+
+
+
+
+
+
+
+<div class="message-box">
+  <h2>Special Message 💗</h2>
+  <p id="loveMessage">Click the button below!</p>
+  <button id="messageButton">New Message ❤️</button>
+</div>
+
+
+
+
+
+<section class="card">
+    <h2>Love Calculator 💗</h2>
+
+    <input type="text" id="nameOne" placeholder="First Name">
+
+    <input type="text" id="nameTwo" placeholder="Second Name">
+
+    <button id="calculateButton">Calculate ❤️</button>
+
+    <h3 id="loveResult"></h3>
+</section>
+
+
+
+
+<section class="card" id="contact">
+    <h2>Contact Us 📩</h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="contactName"
+        placeholder="Your Name" required>
+
+        <input type="email" id="contactEmail"
+        placeholder="Your Email" required>
+
+        <textarea id="contactMessage"
+        placeholder="Write your message..."
+        required></textarea>
+
+        <button type="submit">Send Message ❤️</button>
+
+    </form>
+
+    <p id="formStatus"></p>
+</section>
+
+
+
+
+
+
+<section id="celebration">
+    <h2>Let's Celebrate! 🎉</h2>
+
+    <button id="celebrateButton">
+        Celebrate ❤️
+    </button>
+
+    <div id="confettiContainer"></div>
+</section>
+
+
+
+
+
+
+
+<button id="settingsButton">⚙️ Settings</button>
+
+<div id="settingsPanel">
+    <h2>Website Settings</h2>
+    <p>Welcome to your settings!</p>
+
+    <div class="font-settings">
+        <h3>Font Size 🔠</h3>
+        <button id="smallFont">A-</button>
+        <button id="normalFont">A</button>
+        <button id="largeFont">A+</button>
+    </div>
+
+    <button id="closeSettings">Close ✖</button>
+</div>
+
+<div id="settingsOverlay"></div>
+
+
+
+
+
+
+<div id="heartContainer"></div>
+
+
+<button id="backToTop">⬆️</button>
+
+
+<div id="toast">Your message here ❤️</div>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html
