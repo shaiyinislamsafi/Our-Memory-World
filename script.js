@@ -235,7 +235,7 @@ function createHeart() {
     }, 7000);
 }
 
-setInterval(createHeart, 400);
+setInterval(createHeart, 2000);
 
 
 
@@ -371,7 +371,9 @@ window.addEventListener("load", function() {
 
     setTimeout(function() {
 
-        loader.style.display = "none";
+if (loader) {
+    loader.style.display = "none";
+}
 
     }, 2000);
 
